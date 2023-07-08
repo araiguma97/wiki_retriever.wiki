@@ -1,5 +1,3 @@
-# hitome_server
-
 ## Usage
 
 1. Add "config.php" to directory html/

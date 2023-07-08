@@ -1,5 +1,3 @@
-## Usage
-
 1. Add "config.php" to directory html/
     ```php
     // config.php
